@@ -1,0 +1,2 @@
+# .github
+rst .github metarepository
